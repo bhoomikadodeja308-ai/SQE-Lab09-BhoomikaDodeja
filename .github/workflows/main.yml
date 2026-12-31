@@ -1,0 +1,24 @@
+
+name: DevOps Automatic Pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Check project files
+        run: ls -la
+
+      - name: Verify HTML file
+        run: test -f index.html
+
+      - name: Pipeline successful
+        run: echo "DevOps Pipeline executed successfully!"

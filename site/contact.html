@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us</title>
+</head>
+<body>
+
+    <h1>Contact Us</h1>
+
+    <form id="contactForm">
+
+        <label for="name">Name:</label>
+        <input type="text" id="name">
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="text" id="email" name="email">
+        <br><br>
+
+        <label for="message">Message:</label>
+        <textarea id="message"></textarea>
+        <br><br>
+
+        <button type="button" onclick="submitForm()">Submit</button>
+
+    </form>
+
+    <p id="result"></p>
+
+    <a href="about.html">About Us</a>
+
+    <script>
+        function submitForm() {
+            var name = document.getElementById("name").value;
+            var email = document.getElementById("email").value;
+            var message = document.getElementById("message").value;
+            var result = document.getElementById("result");
+
+            if (name === "" || email === "" || message === "") {
+                result.textContent = "All fields are required";
+            }
+            else if (!email.includes("@") || email.indexOf("@") === 0) {
+                result.textContent = "Enter a valid email";
+            }
+            else {
+                setTimeout(function() {
+                    result.textContent = "Thank you, " + name;
+                }, 1000);
+            }
+        }
+    </script>
+
+</body>
+</html>

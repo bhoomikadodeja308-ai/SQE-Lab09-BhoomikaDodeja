@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Discount Calculator</title>
+</head>
+<body>
+
+    <h1>Discount Calculator</h1>
+
+    <label for="amount">Bill Amount:</label>
+    <input type="text" id="amount">
+
+    <button type="button" id="calculate" onclick="calculateDiscount()">Calculate</button>
+
+    <p id="result"></p>
+
+    <script>
+        function calculateDiscount() {
+            var input = document.getElementById("amount").value.trim();
+            var result = document.getElementById("result");
+
+            if (!/^[0-9]+$/.test(input) || Number(input) <= 0) {
+                result.textContent = "Enter a valid amount";
+                return;
+            }
+
+            var amount = Number(input);
+            var discount = 0;
+
+            if (amount >= 5000) {
+                discount = Math.floor(amount * 0.10);
+            }
+            else if (amount >= 1000) {
+                discount = Math.floor(amount * 0.05);
+            }
+
+            result.textContent = "Payable: Rs. " + (amount - discount);
+        }
+    </script>
+
+</body>
+</html>

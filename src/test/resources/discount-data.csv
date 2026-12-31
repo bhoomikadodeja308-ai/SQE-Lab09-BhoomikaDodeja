@@ -1,0 +1,11 @@
+amount,expected
+500,Payable: Rs. 500
+999,Payable: Rs. 999
+1000,Payable: Rs. 950
+1001,Payable: Rs. 951
+4999,Payable: Rs. 4750
+5000,Payable: Rs. 4500
+5001,Payable: Rs. 4501
+0,Enter a valid amount
+-100,Enter a valid amount
+abc,Enter a valid amount

@@ -1,0 +1,9 @@
+name,seats,promo,expected
+Bhoomika,1,,Booked. Total: Rs. 500
+Bhoomika,2,SAVE10,Booked. Total: Rs. 900
+Bhoomika,2,,Booked. Total: Rs. 1000
+Bhoomika,5,,Booked. Total: Rs. 2500
+,2,,Name is required
+Bhoomika,0,,Seats must be between 1 and 5
+Bhoomika,6,,Seats must be between 1 and 5
+Bhoomika,2,WRONG10,Invalid promo code
